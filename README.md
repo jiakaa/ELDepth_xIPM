@@ -1,6 +1,6 @@
 
 
-<!-- 项目 LOGO -->
+<!-- Project Logo -->
 <br />
 <div align="center">
   <a href="https://github.com/othneildrew/Best-README-Template">
@@ -12,21 +12,21 @@
 
   <p align="center">
     <br />
-    <a href="https://github.com/othneildrew/Best-README-Template"><strong>查看论文 » </strong></a> 
+    <a href="https://github.com/othneildrew/Best-README-Template"><strong>View Paper » </strong></a> 
     <br />
     <br />
-    <a href="https://github.com/othneildrew/Best-README-Template">查看 Demo</a>
+    <a href="https://github.com/othneildrew/Best-README-Template">View Demo</a>
     ·
-    <a href="https://github.com/othneildrew/Best-README-Template/issues">反馈 Bug</a>
+    <a href="https://github.com/othneildrew/Best-README-Template/issues">Report Bug</a>
     ·
-    <a href="https://github.com/othneildrew/Best-README-Template/issues">请求新功能</a>
+    <a href="https://github.com/othneildrew/Best-README-Template/issues">Request Feature</a>
   </p>
 </div>
 
-<!-- 关于本项目 -->
+<!-- About This Project -->
 ## Demo
 
-[点击查看 Demo](https://www.youtube.com/watch?v=MXL8E_asOkI)
+[Click to View Demo](https://www.youtube.com/watch?v=MXL8E_asOkI)
 
 <div align="center">
   <a href="https://www.youtube.com/watch?v=MXL8E_asOkI">
@@ -35,11 +35,11 @@
   <p><b>Video: Demo of Our Method</b></p>
 </div>
 
-<p align="right">(<a href="#top">返回顶部</a>)</p>
+<p align="right">(<a href="#top">Back to Top</a>)</p>
 
-### 依赖
+### Dependencies
 
-原则上要求不是硬性要求，但可能存在一些差异（未测试）：
+These requirements are not strictly mandatory in principle, but there may be some differences (untested):
 
 
   * ubuntu 20.04
@@ -47,7 +47,7 @@
   * CUDA 11.7+
 
 
-### 安装
+### Installation
 
 ```sh
 git clone https://github.com/jiaka/Project-Name.git
@@ -55,55 +55,55 @@ conda create -n ELDepth_xIPM python=3.10
 conda install pytorch==2.1.0 torchvision==0.16.0 pytorch-cuda=12.1 -c pytorch -c nvidia
 pip intall -r requirements_ELDepth.txt
 
-# 进入xlstm项目中, 使用 cuda121 环境安装
+# Enter the xlstm project and install using the cuda121 environment
 git clone https://github.com/NX-AI/xlstm.git 
 cd xlstm
 pip install -e .
 ```
-xlstm如果在ELDepth环境中不好安装，可以单独创建一个环境运行xIPM
+If xlstm is difficult to install in the ELDepth environment, you can create a separate environment to run xIPM.
 
 
 
-<p align="right">(<a href="#top">返回顶部</a>)</p>
+<p align="right">(<a href="#top">Back to Top</a>)</p>
 
 
-<!-- 路线图 -->
-## 路线
+<!-- Roadmap -->
+## Roadmap
 
 - [x] readme.md
 - [x] xIPM benchmark dataset
-- [ ] 评估与推理代码
-- [ ] xIPM训练代码
-- [ ] ELDepth训练代码
+- [ ] Evaluation and inference code
+- [ ] xIPM training code
+- [ ] ELDepth training code
 
 
 
-<p align="right">(<a href="#top">返回顶部</a>)</p>
+<p align="right">(<a href="#top">Back to Top</a>)</p>
 
 
 
 
-<!-- 许可证 -->
-## 许可证
+<!-- License -->
+## License
 
-根据 MIT 许可证分发。打开 [LICENSE.txt](LICENSE.txt) 查看更多内容。
-
-
-<p align="right">(<a href="#top">返回顶部</a>)</p>
+Distributed under the MIT License. See [LICENSE.txt](LICENSE.txt) for more information.
 
 
-<!-- 致谢 -->
-## 致谢
+<p align="right">(<a href="#top">Back to Top</a>)</p>
 
-* [Choose an Open Source License](https://choosealicense.com)
-* [GitHub Emoji Cheat Sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet)
-* [Malven's Flexbox Cheatsheet](https://flexbox.malven.co/)
-* [Malven's Grid Cheatsheet](https://grid.malven.co/)
-* [Img Shields](https://shields.io)
-* [GitHub Pages](https://pages.github.com)
-* [Font Awesome](https://fontawesome.com)
-* [React Icons](https://react-icons.github.io/react-icons/search)
 
-<p align="right">(<a href="#top">返回顶部</a>)</p>
+<!-- Acknowledgments -->
+## Acknowledgments
+
+* [litemono](https://github.com/noahzn/Lite-Mono)
+* [NMRF](https://github.com/aeolusguan/NMRF)
+* [OpenStereo](https://github.com/XiandaGuo/OpenStereo)
+* [ground_normal_filter](https://github.com/manymuch/ground_normal_filter.git)
+* [RoboDepth](https://github.com/worldbench/RoboDepth)
+* [SNE-RoadSeg](https://github.com/hlwang1124/SNE-RoadSeg)
+* [xlstm](https://github.com/NX-AI/xlstm)
+* [lstmkf_ICCV2017](https://github.com/Seleucia/lstmkf_ICCV2017)
+
+<p align="right">(<a href="#top">Back to Top</a>)</p>
 
 
